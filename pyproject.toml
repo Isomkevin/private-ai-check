@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paicheck"
+version = "0.1.0"
+description = "An afternoon-sized security self-check for privately run AI: exposed model servers, unsafe model files, risky agent tools and silent changes."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Kevin Isom" }]
+keywords = ["ai-security", "llm", "ollama", "mcp", "self-hosted", "sovereign-ai", "audit"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "License :: OSI Approved :: MIT License",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+paicheck = "paicheck.cli:main"
+
+[tool.setuptools]
+packages = ["paicheck"]
